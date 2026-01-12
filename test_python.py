@@ -1,8 +1,8 @@
 someNumber = 10
 
-if(someNumber <= 0):
-    print("Over zerro")
-elif(someNumber < 0):
-    print("Bellow zerro")
+if someNumber > 0:
+    print("x is greater than zero")
+elif someNumber < 0:
+    print("x is less than zero")
 else:
-    print("zerro")
+    print("x is equal to zero")
